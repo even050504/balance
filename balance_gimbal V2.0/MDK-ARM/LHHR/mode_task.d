@@ -1,0 +1,84 @@
+lhhr\mode_task.o: ..\colligation\add\mode_task\mode_task.c
+lhhr\mode_task.o: ../colligation/add/detect/detect.h
+lhhr\mode_task.o: ../colligation/Judge/struct_typedef.h
+lhhr\mode_task.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stdbool.h
+lhhr\mode_task.o: ..\colligation\add\mode_task\mode_task.h
+lhhr\mode_task.o: ../colligation/IMU/Bsp/bsp_dwt.h
+lhhr\mode_task.o: ../Inc/main.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+lhhr\mode_task.o: ../Inc/stm32f4xx_hal_conf.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Include/core_cm4.h
+lhhr\mode_task.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stdint.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Include/cmsis_version.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+lhhr\mode_task.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stddef.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_can.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_ex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h
+lhhr\mode_task.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd_ex.h
+lhhr\mode_task.o: ../colligation/add/gimbal_task/gimbal_task.h
+lhhr\mode_task.o: ../colligation/add/pid/bsp_pid.h
+lhhr\mode_task.o: ..\colligation\add\SMC\SMC.h
+lhhr\mode_task.o: ../colligation/add/vision_task/kalman.h
+lhhr\mode_task.o: ../colligation/add/tirgger/tirgger.h
+lhhr\mode_task.o: ../colligation/add/remote_control/remote_control.h
+lhhr\mode_task.o: ../colligation/add/remote_control/bsp_rc.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+lhhr\mode_task.o: ../Inc/FreeRTOSConfig.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
+lhhr\mode_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+lhhr\mode_task.o: ../colligation/add/vision_task/vision_task.h
+lhhr\mode_task.o: ../colligation/IMU/Application/ins_task.h
+lhhr\mode_task.o: ../colligation/IMU/Components/Devices/BMI088driver.h
+lhhr\mode_task.o: ../colligation/IMU/Components/Algorithm/QuaternionEKF.h
+lhhr\mode_task.o: ../colligation/IMU/Components/kalman_filter.h
+lhhr\mode_task.o: ../colligation/IMU/Components/Algorithm/Include/arm_math.h
+lhhr\mode_task.o: ../Drivers/CMSIS/Include/core_cm4.h
+lhhr\mode_task.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\string.h
+lhhr\mode_task.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\math.h
+lhhr\mode_task.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stdlib.h
+lhhr\mode_task.o: ../colligation/IMU/Application/ins_task.h
+lhhr\mode_task.o: ../colligation/add/uart_transmit/bsp_transmit.h
+lhhr\mode_task.o: ../Inc/usart.h
+lhhr\mode_task.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stdio.h
+lhhr\mode_task.o: ../colligation/add/can/CAN_transmit.h
+lhhr\mode_task.o: ../Inc/can.h
+lhhr\mode_task.o: ../colligation/add/can/can_receive.h
+lhhr\mode_task.o: ../colligation/add/can/CAN_transmit.h

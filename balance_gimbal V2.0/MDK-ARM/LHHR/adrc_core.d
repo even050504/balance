@@ -1,0 +1,11 @@
+lhhr\adrc_core.o: ..\ADRC\ADRC_core.c
+lhhr\adrc_core.o: ..\ADRC\ADRC_core.h
+lhhr\adrc_core.o: ..\ADRC\ADRC_user.h
+lhhr\adrc_core.o: ../colligation/Components/Algorithm/Include/arm_math.h
+lhhr\adrc_core.o: ../Drivers/CMSIS/Include/core_cm4.h
+lhhr\adrc_core.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\stdint.h
+lhhr\adrc_core.o: ../Drivers/CMSIS/Include/cmsis_version.h
+lhhr\adrc_core.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+lhhr\adrc_core.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+lhhr\adrc_core.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\string.h
+lhhr\adrc_core.o: D:\KEIL5\ARM\ARMCC\Bin\..\include\math.h

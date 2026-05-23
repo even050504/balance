@@ -1,0 +1,425 @@
+#ifndef __CONFIG_H
+#define __CONFIG_H
+
+#ifndef PI
+#define PI 3.14159265358979323846f
+#endif
+
+/*以下三个define用于控制是否发送电流，不需要发送的部分注掉就可以,用于快速注掉电流*/
+#define GIMBAL_SENT
+#define SHOOT_SENT
+//#define TIRGGER_SENT
+
+#define RELAY
+
+//#define CAP
+#define BAT
+/*********************************************************************************云台参数**************************************************************************************/
+//视觉补偿
+#define VISION_R    0.03f
+#define VISION_PHI  (5.0f*0.01745f)
+
+//*********************************云台无视觉pid
+#define PID_GIMBAL_YAW_ANGLE_KP 0.7f
+#define PID_GIMBAL_YAW_ANGLE_KI 0.0f
+#define PID_GIMBAL_YAW_ANGLE_KD 0.00f
+#define PID_GIMBAL_YAW_ANGLE_IMAX 0.0f
+#define PID_GIMBAL_YAW_ANGLE_IBAND 0.0f
+#define PID_GIMBAL_YAW_ANGLE_MAX 5.0f  
+
+#define PID_GIMBAL_YAW_SPEED_KP 1.1f
+#define PID_GIMBAL_YAW_SPEED_KI 0.0f
+#define PID_GIMBAL_YAW_SPEED_KD 0.0f
+#define PID_GIMBAL_YAW_SPEED_IMAX 2.0f
+#define PID_GIMBAL_YAW_SPEED_MAX 7.0f 
+
+//无视觉yaw前馈
+#define NORMAL_YAW_ALPHA 11.0f
+#define NORMAL_YAW_BELTA 0.0f
+#define NORMAL_YAW_OUTMAX 15.0f
+
+#define PID_GIMBAL_PITCH_ANGLE_KP 0.8//0.8f
+#define PID_GIMBAL_PITCH_ANGLE_KI 0.0f
+#define PID_GIMBAL_PITCH_ANGLE_KD 0.0f
+#define PID_GIMBAL_PITCH_ANGLE_IMAX 0.0f
+#define PID_GIMBAL_PITCH_ANGLE_MAX 7.0f
+
+#define PID_GIMBAL_PITCH_SPEED_KP 1.2//1.2f
+#define PID_GIMBAL_PITCH_SPEED_KI 0.0f
+#define PID_GIMBAL_PITCH_SPEED_KD 0.0f
+#define PID_GIMBAL_PITCH_SPEED_IMAX 0.0f
+#define PID_GIMBAL_PITCH_SPEED_MAX 7.0f
+
+//无视觉pitch前馈
+#define NORMAL_PITCH_ALPHA 10.0f
+#define NORMAL_PITCH_BELTA 0.0f
+#define NORMAL_PITCH_OUTMAX 15.0f
+
+
+
+//***********************************云台装甲板视觉pid 
+#define PID_VISION_YAW_ANGLE_KP 0.5f
+#define PID_VISION_YAW_ANGLE_KI 0.0f
+#define PID_VISION_YAW_ANGLE_KD 0.0f
+#define PID_VISION_YAW_ANGLE_IMAX 0.5f 
+#define PID_VISION_YAW_ANGLE_MAX 5.0f   
+
+#define PID_VISION_YAW_SPEED_KP 1.2f
+#define PID_VISION_YAW_SPEED_KI 0.0f
+#define PID_VISION_YAW_SPEED_KD 0.0f
+#define PID_VISION_YAW_SPEED_IMAX 1.0f
+#define PID_VISION_YAW_SPEED_MAX 7.0f    
+
+//视觉yaw速度前馈（装甲板）
+#define VISION_YAW_ALPHA_V 0.02f
+#define VISION_YAW_BELTA_V 0.0f
+#define VISION_YAW_OUTMAX_V 5.0f
+
+//视觉yaw加速度前馈（装甲板）
+#define VISION_YAW_ALPHA_A 0.55f
+#define VISION_YAW_BELTA_A 0.0f
+#define VISION_YAW_OUTMAX_A 8.0f
+
+//视觉pitch
+#define PID_VISION_PITCH_ANGLE_KP 0.7f
+#define PID_VISION_PITCH_ANGLE_KI 0.0f
+#define PID_VISION_PITCH_ANGLE_KD 0.0f
+#define PID_VISION_PITCH_ANGLE_IBanD 3.0f
+#define PID_VISION_PITCH_ANGLE_IMAX 2.0f
+#define PID_VISION_PITCH_ANGLE_MAX 5.0f  
+
+#define PID_VISION_PITCH_SPEED_KP 1.5f
+#define PID_VISION_PITCH_SPEED_KI 0.0f
+#define PID_VISION_PITCH_SPEED_KD 0.0f
+#define PID_VISION_PITCH_SPEED_IBanD 0.0f
+#define PID_VISION_PITCH_SPEED_IMAX 0.0f
+#define PID_VISION_PITCH_SPEED_MAX 7.0f  
+
+//视觉pitch速度前馈（装甲板）
+#define VISION_PITCH_ALPHA_V 0.09f  
+#define VISION_PITCH_BELTA_V 0.0f
+#define VISION_PITCH_OUTMAX_V 0.5f//1.0f
+
+//视觉pitch加速度前馈（装甲板）
+#define VISION_PITCH_ALPHA_A 0.3f
+#define VISION_PITCH_BELTA_A 0.0f
+#define VISION_PITCH_OUTMAX_A 1.5f
+
+//无视觉pitch
+#define VISION_PITCH_ALPHA 0.1f
+#define VISION_PITCH_BELTA 0.0f
+#define VISION_PITCH_OUTMAX 1.0f
+
+
+//*************************云台前哨站视觉pid 
+#define PID_VISION_YAW_ANGLE_KP_GUARD 0.5f
+#define PID_VISION_YAW_ANGLE_KI_GUARD 0.0f
+#define PID_VISION_YAW_ANGLE_KD_GUARD 0.0f
+#define PID_VISION_YAW_ANGLE_IMAX_GUARD 0.5f 
+#define PID_VISION_YAW_ANGLE_MAX_GUARD 5.0f   
+
+#define PID_VISION_YAW_SPEED_KP_GUARD 1.2f
+#define PID_VISION_YAW_SPEED_KI_GUARD 0.0f
+#define PID_VISION_YAW_SPEED_KD_GUARD 0.0f
+#define PID_VISION_YAW_SPEED_IMAX_GUARD 1.0f
+#define PID_VISION_YAW_SPEED_MAX_GUARD 7.0f    
+
+//视觉yaw速度前馈
+#define VISION_YAW_ALPHA_V_GUARD 0.03f
+#define VISION_YAW_BELTA_V_GUARD 0.0f
+#define VISION_YAW_OUTMAX_V_GUARD 1.5f
+
+//视觉yaw加速度前馈
+#define VISION_YAW_ALPHA_A_GUARD 0.55f
+#define VISION_YAW_BELTA_A_GUARD 0.0f
+#define VISION_YAW_OUTMAX_A_GUARD 4.0f
+
+//视觉pitch
+#define PID_VISION_PITCH_ANGLE_KP_GUARD 0.9f
+#define PID_VISION_PITCH_ANGLE_KI_GUARD 0.01f
+#define PID_VISION_PITCH_ANGLE_KD_GUARD 0.0f
+#define PID_VISION_PITCH_ANGLE_IBanD_GUARD 3.0f
+#define PID_VISION_PITCH_ANGLE_IMAX_GUARD 2.0f
+#define PID_VISION_PITCH_ANGLE_MAX_GUARD 5.0f  
+
+#define PID_VISION_PITCH_SPEED_KP_GUARD 1.5f
+#define PID_VISION_PITCH_SPEED_KI_GUARD 0.0f
+#define PID_VISION_PITCH_SPEED_KD_GUARD 0.0f
+#define PID_VISION_PITCH_SPEED_IBanD_GUARD 0.0f
+#define PID_VISION_PITCH_SPEED_IMAX_GUARD 0.0f
+#define PID_VISION_PITCH_SPEED_MAX_GUARD 7.0f  
+
+//视觉pitch速度前馈（装甲板）
+#define VISION_PITCH_ALPHA_V_GUARD 0.2f  
+#define VISION_PITCH_BELTA_V_GUARD 0.0f
+#define VISION_PITCH_OUTMAX_V_GUARD 0.9f//1.0f
+
+//视觉pitch加速度前馈（装甲板）
+#define VISION_PITCH_ALPHA_A_GUARD 0.1f
+#define VISION_PITCH_BELTA_A_GUARD 0.0f
+#define VISION_PITCH_OUTMAX_A_GUARD 0.0//1.5f
+
+
+//****************************8小符
+//云台视觉pid（打符）
+////yaw(打符)
+//#define PID_VISION_YAW_ANGLE_MECHANISM_KP 0.8f
+//#define PID_VISION_YAW_ANGLE_MECHANISM_KI 0.0f
+//#define PID_VISION_YAW_ANGLE_MECHANISM_KD 0.0f
+//#define PID_VISION_YAW_ANGLE_MECHANISM_IMAX 0.5f
+//#define PID_VISION_YAW_ANGLE_MECHANISM_MAX 3.0f   
+
+//#define PID_VISION_YAW_SPEED_MECHANISM_KP 1.2f
+//#define PID_VISION_YAW_SPEED_MECHANISM_KI 0.0f
+//#define PID_VISION_YAW_SPEED_MECHANISM_KD 0.0f
+//#define PID_VISION_YAW_SPEED_MECHANISM_IMAX 0.0f
+//#define PID_VISION_YAW_SPEED_MECHANISM_MAX 7.0f   
+
+////视觉yaw速度前馈（符）
+//#define VISION_YAW_ALPHA_MECHANIASM_V 0.14f
+//#define VISION_YAW_BELTA_MECHANIASM_V 0.0f
+//#define VISION_YAW_OUTMAX_MECHANIASM_V 1.5f
+
+////视觉yaw加速度前馈（符）
+//#define VISION_YAW_ALPHA_MECHANIASM_A 0.1f
+//#define VISION_YAW_BELTA_MECHANIASM_A 0.0f
+//#define VISION_YAW_OUTMAX_MECHANIASM_A 2.0f
+
+////无视觉前馈
+////视觉yaw速度前馈（符）
+//#define VISION_YAW_ALPHA_MECHANIASM 100.0f
+//#define VISION_YAW_BELTA_MECHANIASM 0.0f
+//#define VISION_YAW_OUTMAX_MECHANIASM 0.0f
+
+////pitch(打符)
+//#define PID_VISION_PITCH_ANGLE_MECHANISM_KP 0.9f
+//#define PID_VISION_PITCH_ANGLE_MECHANISM_KI 0.0f
+//#define PID_VISION_PITCH_ANGLE_MECHANISM_KD 0.0f
+//#define PID_VISION_PITCH_ANGLE_MECHANISM_IMAX 0.5f
+//#define PID_VISION_PITCH_ANGLE_MECHANISM_MAX 3.0f  
+
+//#define PID_VISION_PITCH_SPEED_MECHANISM_KP 1.2f
+//#define PID_VISION_PITCH_SPEED_MECHANISM_KI 0.0f
+//#define PID_VISION_PITCH_SPEED_MECHANISM_KD 0.0f
+//#define PID_VISION_PITCH_SPEED_MECHANISM_IMAX 0.0f
+//#define PID_VISION_PITCH_SPEED_MECHANISM_MAX 1.5f  
+
+////视觉pitch前馈（符）
+//#define VISION_PITCH_ALPHA_MECHANIASM_V 0.1f
+//#define VISION_PITCH_BELTA_MECHANIASM_V 0.0f
+//#define VISION_PITCH_OUTMAX_MECHANIASM_V 1.5f
+
+////视觉pitch前馈（符）
+//#define VISION_PITCH_ALPHA_MECHANIASM_A 2.0f
+//#define VISION_PITCH_BELTA_MECHANIASM_A 0.0f
+//#define VISION_PITCH_OUTMAX_MECHANIASM_A 0.0f
+
+////无视觉前馈
+////视觉pitch前馈（符）
+//#define VISION_PITCH_ALPHA_MECHANIASM 20.0f
+//#define VISION_PITCH_BELTA_MECHANIASM 0.0f
+//#define VISION_PITCH_OUTMAX_MECHANIASM 0.5f
+
+
+
+
+
+
+
+//********************云台视觉pid（打符）
+//yaw(打符)
+#define PID_VISION_YAW_ANGLE_MECHANISM_KP 1.2f
+#define PID_VISION_YAW_ANGLE_MECHANISM_KI 0.0f
+#define PID_VISION_YAW_ANGLE_MECHANISM_KD 0.0f
+#define PID_VISION_YAW_ANGLE_MECHANISM_IMAX 1.0f
+#define PID_VISION_YAW_ANGLE_MECHANISM_MAX 1.8f   
+
+#define PID_VISION_YAW_SPEED_MECHANISM_KP 1.3f
+#define PID_VISION_YAW_SPEED_MECHANISM_KI 0.0f
+#define PID_VISION_YAW_SPEED_MECHANISM_KD 0.0f
+#define PID_VISION_YAW_SPEED_MECHANISM_IMAX 0.0f
+#define PID_VISION_YAW_SPEED_MECHANISM_MAX 7.0f   
+
+//视觉yaw速度前馈（符）
+#define VISION_YAW_ALPHA_MECHANIASM_V 0.16f
+#define VISION_YAW_BELTA_MECHANIASM_V 0.0f
+#define VISION_YAW_OUTMAX_MECHANIASM_V 0.8f
+
+//视觉yaw加速度前馈（符）
+#define VISION_YAW_ALPHA_MECHANIASM_A 0.1f
+#define VISION_YAW_BELTA_MECHANIASM_A 0.0f
+#define VISION_YAW_OUTMAX_MECHANIASM_A 2.0f
+
+//无视觉前馈
+//视觉yaw速度前馈（符）
+#define VISION_YAW_ALPHA_MECHANIASM 100.0f
+#define VISION_YAW_BELTA_MECHANIASM 0.0f
+#define VISION_YAW_OUTMAX_MECHANIASM 0.0f
+
+//pitch(打符)
+#define PID_VISION_PITCH_ANGLE_MECHANISM_KP 1.2f
+#define PID_VISION_PITCH_ANGLE_MECHANISM_KI 0.0f  
+#define PID_VISION_PITCH_ANGLE_MECHANISM_KD 0.0f
+#define PID_VISION_PITCH_ANGLE_MECHANISM_IMAX 0.5f
+#define PID_VISION_PITCH_ANGLE_MECHANISM_MAX 4.0f  
+
+#define PID_VISION_PITCH_SPEED_MECHANISM_KP 1.3f
+#define PID_VISION_PITCH_SPEED_MECHANISM_KI 0.0f
+#define PID_VISION_PITCH_SPEED_MECHANISM_KD 0.0f
+#define PID_VISION_PITCH_SPEED_MECHANISM_IMAX 0.0f
+#define PID_VISION_PITCH_SPEED_MECHANISM_MAX 5.0f  
+
+//视觉pitch前馈（符）
+#define VISION_PITCH_ALPHA_MECHANIASM_V 0.16f
+#define VISION_PITCH_BELTA_MECHANIASM_V 0.0f
+#define VISION_PITCH_OUTMAX_MECHANIASM_V 1.3f
+
+//视觉pitch前馈（符）
+#define VISION_PITCH_ALPHA_MECHANIASM_A 0.03f
+#define VISION_PITCH_BELTA_MECHANIASM_A 0.0f
+#define VISION_PITCH_OUTMAX_MECHANIASM_A 0.0f
+
+//无视觉前馈
+//视觉pitch前馈（符）
+#define VISION_PITCH_ALPHA_MECHANIASM 20.0f
+#define VISION_PITCH_BELTA_MECHANIASM 0.0f
+#define VISION_PITCH_OUTMAX_MECHANIASM 0.5f
+
+
+
+
+//视觉卡尔曼滤波参数
+#define VISION_YAW_T_Q 0.1f
+#define VISION_YAW_T_R 30.0f
+
+#define VISION_PITCH_T_Q 0.1f
+#define VISION_PITCH_T_R 150.0f
+
+//键鼠低通滤波参数
+#define LowPass_YAW_KEY_TIME    0.28f
+#define LowPass_YAW_KEY_NUM    1.8f
+#define LowPass_PITCH_KEY_TIME   0.28f
+#define LowPass_PITCH_KEY_NUM   1.8f
+
+//遥控器赋值系数
+#define RC_YAW_ASSIGN_RATIO   0.0008f
+#define RC_PITCH_ASSIGN_RATIO 0.0003f;
+//键鼠赋值系数
+#define KEY_YAW_ASSIGN_RATIO   0.02f
+#define KEY_PITCH_ASSIGN_RATIO 0.02f
+
+//pitch限位
+#define PITCH_MAX_TAR 22.5f
+#define PITCH_MIN_TAR -28.5f
+/*********************************************************************************摩擦轮参数**************************************************************************************/
+//摩擦轮Pid
+#define PID_SHOOT_KP_LEFT 5.0f
+#define PID_SHOOT_KI_LEFT 0.0f
+#define PID_SHOOT_KD_LEFT 0.0f
+#define PID_SHOOT_IMAX_LEFT 100.0f
+#define PID_SHOOT_MAX_LEFT 16384.0f
+
+#define PID_SHOOT_KP_RIGHT 5.0f
+#define PID_SHOOT_KI_RIGHT 0.0f
+#define PID_SHOOT_KD_RIGHT 0.0f
+#define PID_SHOOT_IMAX_RIGHT 0.0f
+#define PID_SHOOT_MAX_RIGHT 16384.0f
+
+/*摩擦轮转速*/
+#define SHOOT_SPEED_t 6900
+
+/*平均弹速*/
+#define SHOOT_AVERAGE_SPEED 23.0f
+
+/*杂弹过滤*/
+#define BULLET_SPEED_MAX 23.5f
+#define BULLET_SPEED_MIN 22.8f
+
+#define BULLET_SPEED_ADD 12
+#define BULLET_SPEED_MINUS 40
+
+//摩擦轮启动阈值
+#define SHOOT_OPEN_THRESHOLD 1500
+
+//离线热量检测
+//力矩判断阈值
+#define SHOOT_TORQUE_THRESHOLD 1500.0f
+//时间判断阈值(加加法)
+#define SHOOT_TIME_THRESHOLD  18
+
+/********************************************************************************拨弹盘参数**************************************************************************************/
+//拨弹盘pid
+#define PID_TIRGGER_ANGLE_SINGLE_KP 0.25f
+#define PID_TIRGGER_ANGLE_SINGLE_KI 0.0f
+#define PID_TIRGGER_ANGLE_SINGLE_KD 0.0f
+#define PID_TIRGGER_ANGLE_SINGLE_IMAX 0.0f
+#define PID_TIRGGER_ANGLE_SINGLE_MAX 7000.0f
+
+#define PID_TIRGGER_SPEED_SINGLE_KP 8.0f
+#define PID_TIRGGER_SPEED_SINGLE_KI 0.0f
+#define PID_TIRGGER_SPEED_SINGLE_KD 0.0f
+#define PID_TIRGGER_SPEED_SINGLE_IMAX 0.0f
+#define PID_TIRGGER_SPEED_SINGLE_MAX 8000.0f
+
+#define PID_TIRGGER_SPEED_LONG_KP 15.0f    
+#define PID_TIRGGER_SPEED_LONG_KI 0.0f		
+#define PID_TIRGGER_SPEED_LONG_KD 0.0f
+#define PID_TIRGGER_SPEED_LONG_IMAX 0.0f
+#define PID_TIRGGER_SPEED_LONG_MAX 8000.0f
+
+#define TIRGGER_ECD 32764*2.5f  //8191*36/9  拨弹盘转动一格
+
+//单发完成阈值
+#define TIRGGER_SINGLE_OVER_THRESHOLD 3000
+//回拨完成阈值 
+#define IIRGGER_BACK_OVER_THRESHOLD  4000
+
+//卡弹计时 
+//力矩阈值
+#define TIRGGER_FORWARD_TORQUE_THRESHOLD 6000
+#define TIRGGER_BACK_TORQUE_THRESHOLD 7000
+//计时阈值
+#define TIRGGER_FORWARD_TIME_THRESHOLD 80
+#define TIRGGER_BACK_TIME_THRESHOLD 80
+
+//拨弹盘转速
+#define   V_TIRGGER_01 -240*2.5f
+#define   V_TIRGGER_02 -480*2.5f
+#define   V_TIRGGER_03 -720*2.5f
+#define   V_TIRGGER_04 -960*2.5f
+#define   V_TIRGGER_05 -1200*2.5f
+#define   V_TIRGGER_06 -1440*2.5f
+#define   V_TIRGGER_07 -1680*2.5f
+#define   V_TIRGGER_08 -1920*2.5f
+#define   V_TIRGGER_09 -2160*2.5f
+#define   V_TIRGGER_10 -2400*2.5f 
+#define   V_TIRGGER_11 -2640*2.5f
+#define   V_TIRGGER_12 -2880*2.5f
+#define   V_TIRGGER_13 -3120*2.5f
+#define   V_TIRGGER_14 -3360*2.5f
+#define   V_TIRGGER_15 -3600*2.5f//正在用
+#define   V_TIRGGER_16 -3840*2.5f
+#define   V_TIRGGER_17 -4080*2.5f
+#define   V_TIRGGER_18 -4320*2.5f
+#define   V_TIRGGER_19 -4560*2.5f
+#define   V_TIRGGER_20 -4800*2.5f
+#define   V_TIRGGER_21 -5040*2.5f
+#define   V_TIRGGER_22 -5280*2.5f
+#define   V_TIRGGER_23 -5520*2.5f
+#define   V_TIRGGER_24 -5760*2.5f
+#define   V_TIRGGER_25 -6000*2.5f
+#define   V_TIRGGER_26 -6240*2.5f
+#define   V_TIRGGER_27 -6480*2.5f
+#define   V_TIRGGER_28 -6720*2.5f
+#define   V_TIRGGER_29 -6960*2.5f
+#define   V_TIRGGER_30 -7200*2.5f
+
+
+/*********************************************************************************底盘参数**************************************************************************************/
+//云台——底盘跟随编码值
+#define  YAW_CHASSIS_FRONT  -175.0f
+#define  YAW_CHASSIS_BACK   5.0f 
+
+#endif
+
+

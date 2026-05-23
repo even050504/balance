@@ -1,0 +1,76 @@
+lhhr\freertos.o: ../Src/freertos.c
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+lhhr\freertos.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stddef.h
+lhhr\freertos.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stdint.h
+lhhr\freertos.o: ../Inc/FreeRTOSConfig.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+lhhr\freertos.o: ../Inc/main.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+lhhr\freertos.o: ../Inc/stm32f4xx_hal_conf.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+lhhr\freertos.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+lhhr\freertos.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+lhhr\freertos.o: ../Drivers/CMSIS/Include/core_cm4.h
+lhhr\freertos.o: ../Drivers/CMSIS/Include/cmsis_version.h
+lhhr\freertos.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+lhhr\freertos.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+lhhr\freertos.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+lhhr\freertos.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_can.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_ex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h
+lhhr\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd_ex.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS/cmsis_os.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
+lhhr\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+lhhr\freertos.o: ../colligation/IMU/Application/ins_task.h
+lhhr\freertos.o: ../colligation/IMU/Components/Devices/BMI088driver.h
+lhhr\freertos.o: ../colligation/IMU/Components/Algorithm/QuaternionEKF.h
+lhhr\freertos.o: ../colligation/IMU/Components/kalman_filter.h
+lhhr\freertos.o: ../colligation/IMU/Components/Algorithm/Include/arm_math.h
+lhhr\freertos.o: ../Drivers/CMSIS/Include/core_cm4.h
+lhhr\freertos.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\string.h
+lhhr\freertos.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\math.h
+lhhr\freertos.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stdlib.h
+lhhr\freertos.o: ../colligation/IMU/Application/ins_task.h
+lhhr\freertos.o: ../colligation/add/gimbal_task/gimbal_task.h
+lhhr\freertos.o: D:\keil5 download\keil 540\ARM\ARMCC\Bin\..\include\stdbool.h
+lhhr\freertos.o: ../colligation/add/pid/bsp_pid.h
+lhhr\freertos.o: ..\colligation\add\SMC\SMC.h
+lhhr\freertos.o: ../colligation/add/vision_task/kalman.h
+lhhr\freertos.o: ../colligation/add/mode_task/mode_task.h
+lhhr\freertos.o: ../colligation/IMU/Bsp/bsp_dwt.h
+lhhr\freertos.o: ../colligation/add/shoot/shoot.h
+lhhr\freertos.o: ../colligation/Judge/struct_typedef.h
+lhhr\freertos.o: ../colligation/add/tirgger/tirgger.h
+lhhr\freertos.o: ../colligation/add/vision_task/vision_task.h
+lhhr\freertos.o: ../colligation/add/vofa/vofa.h
